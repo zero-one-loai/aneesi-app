@@ -1,0 +1,27 @@
+# Secrets and keystores (NEVER commit)
+keystore_backup/
+*.jks
+*.keystore
+key.properties
+mobile/android/key.properties
+mobile/android/app/*.jks
+
+# Large local reciter raw/archived folders (already bundled 16k Opus in mobile/assets/audio/)
+hazza_al_balushi_mp3/
+hazza_al_balushi_opus/
+fares_abbad_opus/
+المصحف فارس عباد/
+cloud_audio_out/
+build_audio/
+
+# Flutter / Android build artifacts
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/android/.gradle/
+mobile/android/local.properties
+*.apk
+*.aab
+.DS_Store
+Thumbs.db

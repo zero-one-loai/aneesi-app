@@ -1,0 +1,833 @@
+[
+  {
+    "id": "hazza_al_balushi",
+    "name_ar": "هزاع البلوشي",
+    "name_en": "Hazza Al-Balushi",
+    "riwaya_ar": "حفص عن عاصم",
+    "riwaya_en": "Hafs 'an Asim",
+    "image_asset": "assets/images/reciters/hazza_al_balushi.png",
+    "surahs_count": 91,
+    "total_mb": 101.11,
+    "surahs": [
+      {
+        "surah_id": 1,
+        "name_ar": "الفاتحة",
+        "name_en": "Al-Fatihah",
+        "verses_count": 7,
+        "duration_sec": 37,
+        "size_bytes": 76402,
+        "asset_path": "assets/audio/hazza_al_balushi/001.opus"
+      },
+      {
+        "surah_id": 6,
+        "name_ar": "الأنعام",
+        "name_en": "Al-An'am",
+        "verses_count": 165,
+        "duration_sec": 4121,
+        "size_bytes": 8802048,
+        "asset_path": "assets/audio/hazza_al_balushi/006.opus"
+      },
+      {
+        "surah_id": 8,
+        "name_ar": "الأنفال",
+        "name_en": "Al-Anfal",
+        "verses_count": 75,
+        "duration_sec": 1657,
+        "size_bytes": 3539811,
+        "asset_path": "assets/audio/hazza_al_balushi/008.opus"
+      },
+      {
+        "surah_id": 12,
+        "name_ar": "يوسف",
+        "name_en": "Yusuf",
+        "verses_count": 111,
+        "duration_sec": 2007,
+        "size_bytes": 4262793,
+        "asset_path": "assets/audio/hazza_al_balushi/012.opus"
+      },
+      {
+        "surah_id": 13,
+        "name_ar": "الرعد",
+        "name_en": "Ar-Ra'd",
+        "verses_count": 43,
+        "duration_sec": 1003,
+        "size_bytes": 2099558,
+        "asset_path": "assets/audio/hazza_al_balushi/013.opus"
+      },
+      {
+        "surah_id": 14,
+        "name_ar": "ابراهيم",
+        "name_en": "Ibrahim",
+        "verses_count": 52,
+        "duration_sec": 995,
+        "size_bytes": 2080799,
+        "asset_path": "assets/audio/hazza_al_balushi/014.opus"
+      },
+      {
+        "surah_id": 15,
+        "name_ar": "الحجر",
+        "name_en": "Al-Hijr",
+        "verses_count": 99,
+        "duration_sec": 783,
+        "size_bytes": 1679426,
+        "asset_path": "assets/audio/hazza_al_balushi/015.opus"
+      },
+      {
+        "surah_id": 17,
+        "name_ar": "الإسراء",
+        "name_en": "Al-Isra",
+        "verses_count": 111,
+        "duration_sec": 1881,
+        "size_bytes": 3986482,
+        "asset_path": "assets/audio/hazza_al_balushi/017.opus"
+      },
+      {
+        "surah_id": 18,
+        "name_ar": "الكهف",
+        "name_en": "Al-Kahf",
+        "verses_count": 110,
+        "duration_sec": 1950,
+        "size_bytes": 4064508,
+        "asset_path": "assets/audio/hazza_al_balushi/018.opus"
+      },
+      {
+        "surah_id": 19,
+        "name_ar": "مريم",
+        "name_en": "Maryam",
+        "verses_count": 98,
+        "duration_sec": 1097,
+        "size_bytes": 2295657,
+        "asset_path": "assets/audio/hazza_al_balushi/019.opus"
+      },
+      {
+        "surah_id": 20,
+        "name_ar": "طه",
+        "name_en": "Taha",
+        "verses_count": 135,
+        "duration_sec": 1685,
+        "size_bytes": 3571463,
+        "asset_path": "assets/audio/hazza_al_balushi/020.opus"
+      },
+      {
+        "surah_id": 21,
+        "name_ar": "الأنبياء",
+        "name_en": "Al-Anbya",
+        "verses_count": 112,
+        "duration_sec": 1487,
+        "size_bytes": 3161705,
+        "asset_path": "assets/audio/hazza_al_balushi/021.opus"
+      },
+      {
+        "surah_id": 22,
+        "name_ar": "الحج",
+        "name_en": "Al-Hajj",
+        "verses_count": 78,
+        "duration_sec": 1578,
+        "size_bytes": 3355870,
+        "asset_path": "assets/audio/hazza_al_balushi/022.opus"
+      },
+      {
+        "surah_id": 25,
+        "name_ar": "الفرقان",
+        "name_en": "Al-Furqan",
+        "verses_count": 77,
+        "duration_sec": 1074,
+        "size_bytes": 2293619,
+        "asset_path": "assets/audio/hazza_al_balushi/025.opus"
+      },
+      {
+        "surah_id": 29,
+        "name_ar": "العنكبوت",
+        "name_en": "Al-'Ankabut",
+        "verses_count": 69,
+        "duration_sec": 1275,
+        "size_bytes": 2723183,
+        "asset_path": "assets/audio/hazza_al_balushi/029.opus"
+      },
+      {
+        "surah_id": 30,
+        "name_ar": "الروم",
+        "name_en": "Ar-Rum",
+        "verses_count": 60,
+        "duration_sec": 1106,
+        "size_bytes": 2366412,
+        "asset_path": "assets/audio/hazza_al_balushi/030.opus"
+      },
+      {
+        "surah_id": 31,
+        "name_ar": "لقمان",
+        "name_en": "Luqman",
+        "verses_count": 34,
+        "duration_sec": 667,
+        "size_bytes": 1408679,
+        "asset_path": "assets/audio/hazza_al_balushi/031.opus"
+      },
+      {
+        "surah_id": 32,
+        "name_ar": "السجدة",
+        "name_en": "As-Sajdah",
+        "verses_count": 30,
+        "duration_sec": 511,
+        "size_bytes": 1088517,
+        "asset_path": "assets/audio/hazza_al_balushi/032.opus"
+      },
+      {
+        "surah_id": 34,
+        "name_ar": "سبإ",
+        "name_en": "Saba",
+        "verses_count": 54,
+        "duration_sec": 1151,
+        "size_bytes": 2432603,
+        "asset_path": "assets/audio/hazza_al_balushi/034.opus"
+      },
+      {
+        "surah_id": 35,
+        "name_ar": "فاطر",
+        "name_en": "Fatir",
+        "verses_count": 45,
+        "duration_sec": 1020,
+        "size_bytes": 2160526,
+        "asset_path": "assets/audio/hazza_al_balushi/035.opus"
+      },
+      {
+        "surah_id": 36,
+        "name_ar": "يس",
+        "name_en": "Ya-Sin",
+        "verses_count": 83,
+        "duration_sec": 913,
+        "size_bytes": 1941670,
+        "asset_path": "assets/audio/hazza_al_balushi/036.opus"
+      },
+      {
+        "surah_id": 37,
+        "name_ar": "الصافات",
+        "name_en": "As-Saffat",
+        "verses_count": 182,
+        "duration_sec": 1151,
+        "size_bytes": 2445501,
+        "asset_path": "assets/audio/hazza_al_balushi/037.opus"
+      },
+      {
+        "surah_id": 38,
+        "name_ar": "ص",
+        "name_en": "Sad",
+        "verses_count": 88,
+        "duration_sec": 898,
+        "size_bytes": 1904477,
+        "asset_path": "assets/audio/hazza_al_balushi/038.opus"
+      },
+      {
+        "surah_id": 39,
+        "name_ar": "الزمر",
+        "name_en": "Az-Zumar",
+        "verses_count": 75,
+        "duration_sec": 1458,
+        "size_bytes": 3122063,
+        "asset_path": "assets/audio/hazza_al_balushi/039.opus"
+      },
+      {
+        "surah_id": 40,
+        "name_ar": "غافر",
+        "name_en": "Ghafir",
+        "verses_count": 85,
+        "duration_sec": 1594,
+        "size_bytes": 3373018,
+        "asset_path": "assets/audio/hazza_al_balushi/040.opus"
+      },
+      {
+        "surah_id": 41,
+        "name_ar": "فصلت",
+        "name_en": "Fussilat",
+        "verses_count": 54,
+        "duration_sec": 1116,
+        "size_bytes": 2375543,
+        "asset_path": "assets/audio/hazza_al_balushi/041.opus"
+      },
+      {
+        "surah_id": 42,
+        "name_ar": "الشورى",
+        "name_en": "Ash-Shuraa",
+        "verses_count": 53,
+        "duration_sec": 997,
+        "size_bytes": 2120313,
+        "asset_path": "assets/audio/hazza_al_balushi/042.opus"
+      },
+      {
+        "surah_id": 43,
+        "name_ar": "الزخرف",
+        "name_en": "Az-Zukhruf",
+        "verses_count": 89,
+        "duration_sec": 1087,
+        "size_bytes": 2311530,
+        "asset_path": "assets/audio/hazza_al_balushi/043.opus"
+      },
+      {
+        "surah_id": 44,
+        "name_ar": "الدخان",
+        "name_en": "Ad-Dukhan",
+        "verses_count": 59,
+        "duration_sec": 495,
+        "size_bytes": 1048917,
+        "asset_path": "assets/audio/hazza_al_balushi/044.opus"
+      },
+      {
+        "surah_id": 45,
+        "name_ar": "الجاثية",
+        "name_en": "Al-Jathiyah",
+        "verses_count": 37,
+        "duration_sec": 600,
+        "size_bytes": 1281072,
+        "asset_path": "assets/audio/hazza_al_balushi/045.opus"
+      },
+      {
+        "surah_id": 46,
+        "name_ar": "الأحقاف",
+        "name_en": "Al-Ahqaf",
+        "verses_count": 35,
+        "duration_sec": 796,
+        "size_bytes": 1698646,
+        "asset_path": "assets/audio/hazza_al_balushi/046.opus"
+      },
+      {
+        "surah_id": 47,
+        "name_ar": "محمد",
+        "name_en": "Muhammad",
+        "verses_count": 38,
+        "duration_sec": 695,
+        "size_bytes": 1451962,
+        "asset_path": "assets/audio/hazza_al_balushi/047.opus"
+      },
+      {
+        "surah_id": 49,
+        "name_ar": "الحجرات",
+        "name_en": "Al-Hujurat",
+        "verses_count": 18,
+        "duration_sec": 522,
+        "size_bytes": 1092895,
+        "asset_path": "assets/audio/hazza_al_balushi/049.opus"
+      },
+      {
+        "surah_id": 50,
+        "name_ar": "ق",
+        "name_en": "Qaf",
+        "verses_count": 45,
+        "duration_sec": 532,
+        "size_bytes": 1117695,
+        "asset_path": "assets/audio/hazza_al_balushi/050.opus"
+      },
+      {
+        "surah_id": 51,
+        "name_ar": "الذاريات",
+        "name_en": "Adh-Dhariyat",
+        "verses_count": 60,
+        "duration_sec": 432,
+        "size_bytes": 900822,
+        "asset_path": "assets/audio/hazza_al_balushi/051.opus"
+      },
+      {
+        "surah_id": 52,
+        "name_ar": "الطور",
+        "name_en": "At-Tur",
+        "verses_count": 49,
+        "duration_sec": 383,
+        "size_bytes": 805292,
+        "asset_path": "assets/audio/hazza_al_balushi/052.opus"
+      },
+      {
+        "surah_id": 53,
+        "name_ar": "النجم",
+        "name_en": "An-Najm",
+        "verses_count": 62,
+        "duration_sec": 432,
+        "size_bytes": 904554,
+        "asset_path": "assets/audio/hazza_al_balushi/053.opus"
+      },
+      {
+        "surah_id": 54,
+        "name_ar": "القمر",
+        "name_en": "Al-Qamar",
+        "verses_count": 55,
+        "duration_sec": 407,
+        "size_bytes": 854270,
+        "asset_path": "assets/audio/hazza_al_balushi/054.opus"
+      },
+      {
+        "surah_id": 55,
+        "name_ar": "الرحمن",
+        "name_en": "Ar-Rahman",
+        "verses_count": 78,
+        "duration_sec": 529,
+        "size_bytes": 1110626,
+        "asset_path": "assets/audio/hazza_al_balushi/055.opus"
+      },
+      {
+        "surah_id": 56,
+        "name_ar": "الواقعة",
+        "name_en": "Al-Waqi'ah",
+        "verses_count": 96,
+        "duration_sec": 536,
+        "size_bytes": 1127340,
+        "asset_path": "assets/audio/hazza_al_balushi/056.opus"
+      },
+      {
+        "surah_id": 57,
+        "name_ar": "الحديد",
+        "name_en": "Al-Hadid",
+        "verses_count": 29,
+        "duration_sec": 714,
+        "size_bytes": 1503823,
+        "asset_path": "assets/audio/hazza_al_balushi/057.opus"
+      },
+      {
+        "surah_id": 61,
+        "name_ar": "الصف",
+        "name_en": "As-Saf",
+        "verses_count": 14,
+        "duration_sec": 313,
+        "size_bytes": 657356,
+        "asset_path": "assets/audio/hazza_al_balushi/061.opus"
+      },
+      {
+        "surah_id": 63,
+        "name_ar": "المنافقون",
+        "name_en": "Al-Munafiqun",
+        "verses_count": 11,
+        "duration_sec": 245,
+        "size_bytes": 523438,
+        "asset_path": "assets/audio/hazza_al_balushi/063.opus"
+      },
+      {
+        "surah_id": 67,
+        "name_ar": "الملك",
+        "name_en": "Al-Mulk",
+        "verses_count": 30,
+        "duration_sec": 388,
+        "size_bytes": 818657,
+        "asset_path": "assets/audio/hazza_al_balushi/067.opus"
+      },
+      {
+        "surah_id": 68,
+        "name_ar": "القلم",
+        "name_en": "Al-Qalam",
+        "verses_count": 52,
+        "duration_sec": 395,
+        "size_bytes": 830923,
+        "asset_path": "assets/audio/hazza_al_balushi/068.opus"
+      },
+      {
+        "surah_id": 69,
+        "name_ar": "الحاقة",
+        "name_en": "Al-Haqqah",
+        "verses_count": 52,
+        "duration_sec": 334,
+        "size_bytes": 701827,
+        "asset_path": "assets/audio/hazza_al_balushi/069.opus"
+      },
+      {
+        "surah_id": 70,
+        "name_ar": "المعارج",
+        "name_en": "Al-Ma'arij",
+        "verses_count": 44,
+        "duration_sec": 291,
+        "size_bytes": 613351,
+        "asset_path": "assets/audio/hazza_al_balushi/070.opus"
+      },
+      {
+        "surah_id": 71,
+        "name_ar": "نوح",
+        "name_en": "Nuh",
+        "verses_count": 28,
+        "duration_sec": 258,
+        "size_bytes": 539178,
+        "asset_path": "assets/audio/hazza_al_balushi/071.opus"
+      },
+      {
+        "surah_id": 72,
+        "name_ar": "الجن",
+        "name_en": "Al-Jinn",
+        "verses_count": 28,
+        "duration_sec": 318,
+        "size_bytes": 667048,
+        "asset_path": "assets/audio/hazza_al_balushi/072.opus"
+      },
+      {
+        "surah_id": 73,
+        "name_ar": "المزمل",
+        "name_en": "Al-Muzzammil",
+        "verses_count": 20,
+        "duration_sec": 232,
+        "size_bytes": 485965,
+        "asset_path": "assets/audio/hazza_al_balushi/073.opus"
+      },
+      {
+        "surah_id": 74,
+        "name_ar": "المدثر",
+        "name_en": "Al-Muddaththir",
+        "verses_count": 56,
+        "duration_sec": 307,
+        "size_bytes": 647032,
+        "asset_path": "assets/audio/hazza_al_balushi/074.opus"
+      },
+      {
+        "surah_id": 75,
+        "name_ar": "القيامة",
+        "name_en": "Al-Qiyamah",
+        "verses_count": 40,
+        "duration_sec": 197,
+        "size_bytes": 414199,
+        "asset_path": "assets/audio/hazza_al_balushi/075.opus"
+      },
+      {
+        "surah_id": 76,
+        "name_ar": "الانسان",
+        "name_en": "Al-Insan",
+        "verses_count": 31,
+        "duration_sec": 299,
+        "size_bytes": 625250,
+        "asset_path": "assets/audio/hazza_al_balushi/076.opus"
+      },
+      {
+        "surah_id": 77,
+        "name_ar": "المرسلات",
+        "name_en": "Al-Mursalat",
+        "verses_count": 50,
+        "duration_sec": 256,
+        "size_bytes": 535693,
+        "asset_path": "assets/audio/hazza_al_balushi/077.opus"
+      },
+      {
+        "surah_id": 78,
+        "name_ar": "النبإ",
+        "name_en": "An-Naba",
+        "verses_count": 40,
+        "duration_sec": 234,
+        "size_bytes": 487394,
+        "asset_path": "assets/audio/hazza_al_balushi/078.opus"
+      },
+      {
+        "surah_id": 79,
+        "name_ar": "النازعات",
+        "name_en": "An-Nazi'at",
+        "verses_count": 46,
+        "duration_sec": 217,
+        "size_bytes": 452852,
+        "asset_path": "assets/audio/hazza_al_balushi/079.opus"
+      },
+      {
+        "surah_id": 80,
+        "name_ar": "عبس",
+        "name_en": "'Abasa",
+        "verses_count": 42,
+        "duration_sec": 183,
+        "size_bytes": 380630,
+        "asset_path": "assets/audio/hazza_al_balushi/080.opus"
+      },
+      {
+        "surah_id": 81,
+        "name_ar": "التكوير",
+        "name_en": "At-Takwir",
+        "verses_count": 29,
+        "duration_sec": 130,
+        "size_bytes": 271536,
+        "asset_path": "assets/audio/hazza_al_balushi/081.opus"
+      },
+      {
+        "surah_id": 82,
+        "name_ar": "الإنفطار",
+        "name_en": "Al-Infitar",
+        "verses_count": 19,
+        "duration_sec": 97,
+        "size_bytes": 202255,
+        "asset_path": "assets/audio/hazza_al_balushi/082.opus"
+      },
+      {
+        "surah_id": 83,
+        "name_ar": "المطففين",
+        "name_en": "Al-Mutaffifin",
+        "verses_count": 36,
+        "duration_sec": 211,
+        "size_bytes": 444410,
+        "asset_path": "assets/audio/hazza_al_balushi/083.opus"
+      },
+      {
+        "surah_id": 84,
+        "name_ar": "الإنشقاق",
+        "name_en": "Al-Inshiqaq",
+        "verses_count": 25,
+        "duration_sec": 121,
+        "size_bytes": 251836,
+        "asset_path": "assets/audio/hazza_al_balushi/084.opus"
+      },
+      {
+        "surah_id": 85,
+        "name_ar": "البروج",
+        "name_en": "Al-Buruj",
+        "verses_count": 22,
+        "duration_sec": 133,
+        "size_bytes": 279280,
+        "asset_path": "assets/audio/hazza_al_balushi/085.opus"
+      },
+      {
+        "surah_id": 86,
+        "name_ar": "الطارق",
+        "name_en": "At-Tariq",
+        "verses_count": 17,
+        "duration_sec": 80,
+        "size_bytes": 166260,
+        "asset_path": "assets/audio/hazza_al_balushi/086.opus"
+      },
+      {
+        "surah_id": 87,
+        "name_ar": "الأعلى",
+        "name_en": "Al-A'la",
+        "verses_count": 19,
+        "duration_sec": 82,
+        "size_bytes": 169572,
+        "asset_path": "assets/audio/hazza_al_balushi/087.opus"
+      },
+      {
+        "surah_id": 88,
+        "name_ar": "الغاشية",
+        "name_en": "Al-Ghashiyah",
+        "verses_count": 26,
+        "duration_sec": 106,
+        "size_bytes": 223040,
+        "asset_path": "assets/audio/hazza_al_balushi/088.opus"
+      },
+      {
+        "surah_id": 89,
+        "name_ar": "الفجر",
+        "name_en": "Al-Fajr",
+        "verses_count": 30,
+        "duration_sec": 169,
+        "size_bytes": 353322,
+        "asset_path": "assets/audio/hazza_al_balushi/089.opus"
+      },
+      {
+        "surah_id": 90,
+        "name_ar": "البلد",
+        "name_en": "Al-Balad",
+        "verses_count": 20,
+        "duration_sec": 90,
+        "size_bytes": 188943,
+        "asset_path": "assets/audio/hazza_al_balushi/090.opus"
+      },
+      {
+        "surah_id": 91,
+        "name_ar": "الشمس",
+        "name_en": "Ash-Shams",
+        "verses_count": 15,
+        "duration_sec": 69,
+        "size_bytes": 143944,
+        "asset_path": "assets/audio/hazza_al_balushi/091.opus"
+      },
+      {
+        "surah_id": 92,
+        "name_ar": "الليل",
+        "name_en": "Al-Layl",
+        "verses_count": 21,
+        "duration_sec": 88,
+        "size_bytes": 182523,
+        "asset_path": "assets/audio/hazza_al_balushi/092.opus"
+      },
+      {
+        "surah_id": 93,
+        "name_ar": "الضحى",
+        "name_en": "Ad-Duhaa",
+        "verses_count": 11,
+        "duration_sec": 51,
+        "size_bytes": 107385,
+        "asset_path": "assets/audio/hazza_al_balushi/093.opus"
+      },
+      {
+        "surah_id": 94,
+        "name_ar": "الشرح",
+        "name_en": "Ash-Sharh",
+        "verses_count": 8,
+        "duration_sec": 34,
+        "size_bytes": 68786,
+        "asset_path": "assets/audio/hazza_al_balushi/094.opus"
+      },
+      {
+        "surah_id": 95,
+        "name_ar": "التين",
+        "name_en": "At-Tin",
+        "verses_count": 8,
+        "duration_sec": 46,
+        "size_bytes": 96647,
+        "asset_path": "assets/audio/hazza_al_balushi/095.opus"
+      },
+      {
+        "surah_id": 96,
+        "name_ar": "العلق",
+        "name_en": "Al-'Alaq",
+        "verses_count": 19,
+        "duration_sec": 81,
+        "size_bytes": 168513,
+        "asset_path": "assets/audio/hazza_al_balushi/096.opus"
+      },
+      {
+        "surah_id": 97,
+        "name_ar": "القدر",
+        "name_en": "Al-Qadr",
+        "verses_count": 5,
+        "duration_sec": 34,
+        "size_bytes": 71813,
+        "asset_path": "assets/audio/hazza_al_balushi/097.opus"
+      },
+      {
+        "surah_id": 98,
+        "name_ar": "البينة",
+        "name_en": "Al-Bayyinah",
+        "verses_count": 8,
+        "duration_sec": 107,
+        "size_bytes": 222488,
+        "asset_path": "assets/audio/hazza_al_balushi/098.opus"
+      },
+      {
+        "surah_id": 99,
+        "name_ar": "الزلزلة",
+        "name_en": "Az-Zalzalah",
+        "verses_count": 8,
+        "duration_sec": 46,
+        "size_bytes": 95516,
+        "asset_path": "assets/audio/hazza_al_balushi/099.opus"
+      },
+      {
+        "surah_id": 100,
+        "name_ar": "العاديات",
+        "name_en": "Al-'Adiyat",
+        "verses_count": 11,
+        "duration_sec": 52,
+        "size_bytes": 108009,
+        "asset_path": "assets/audio/hazza_al_balushi/100.opus"
+      },
+      {
+        "surah_id": 101,
+        "name_ar": "القارعة",
+        "name_en": "Al-Qari'ah",
+        "verses_count": 11,
+        "duration_sec": 46,
+        "size_bytes": 93832,
+        "asset_path": "assets/audio/hazza_al_balushi/101.opus"
+      },
+      {
+        "surah_id": 102,
+        "name_ar": "التكاثر",
+        "name_en": "At-Takathur",
+        "verses_count": 8,
+        "duration_sec": 41,
+        "size_bytes": 85119,
+        "asset_path": "assets/audio/hazza_al_balushi/102.opus"
+      },
+      {
+        "surah_id": 103,
+        "name_ar": "العصر",
+        "name_en": "Al-'Asr",
+        "verses_count": 3,
+        "duration_sec": 20,
+        "size_bytes": 40955,
+        "asset_path": "assets/audio/hazza_al_balushi/103.opus"
+      },
+      {
+        "surah_id": 104,
+        "name_ar": "الهمزة",
+        "name_en": "Al-Humazah",
+        "verses_count": 9,
+        "duration_sec": 41,
+        "size_bytes": 85685,
+        "asset_path": "assets/audio/hazza_al_balushi/104.opus"
+      },
+      {
+        "surah_id": 105,
+        "name_ar": "الفيل",
+        "name_en": "Al-Fil",
+        "verses_count": 5,
+        "duration_sec": 32,
+        "size_bytes": 67161,
+        "asset_path": "assets/audio/hazza_al_balushi/105.opus"
+      },
+      {
+        "surah_id": 106,
+        "name_ar": "قريش",
+        "name_en": "Quraysh",
+        "verses_count": 4,
+        "duration_sec": 27,
+        "size_bytes": 55722,
+        "asset_path": "assets/audio/hazza_al_balushi/106.opus"
+      },
+      {
+        "surah_id": 107,
+        "name_ar": "الماعون",
+        "name_en": "Al-Ma'un",
+        "verses_count": 7,
+        "duration_sec": 33,
+        "size_bytes": 68230,
+        "asset_path": "assets/audio/hazza_al_balushi/107.opus"
+      },
+      {
+        "surah_id": 108,
+        "name_ar": "الكوثر",
+        "name_en": "Al-Kawthar",
+        "verses_count": 3,
+        "duration_sec": 17,
+        "size_bytes": 34995,
+        "asset_path": "assets/audio/hazza_al_balushi/108.opus"
+      },
+      {
+        "surah_id": 109,
+        "name_ar": "الكافرون",
+        "name_en": "Al-Kafirun",
+        "verses_count": 6,
+        "duration_sec": 36,
+        "size_bytes": 75080,
+        "asset_path": "assets/audio/hazza_al_balushi/109.opus"
+      },
+      {
+        "surah_id": 110,
+        "name_ar": "النصر",
+        "name_en": "An-Nasr",
+        "verses_count": 3,
+        "duration_sec": 26,
+        "size_bytes": 53228,
+        "asset_path": "assets/audio/hazza_al_balushi/110.opus"
+      },
+      {
+        "surah_id": 111,
+        "name_ar": "المسد",
+        "name_en": "Al-Masad",
+        "verses_count": 5,
+        "duration_sec": 30,
+        "size_bytes": 61185,
+        "asset_path": "assets/audio/hazza_al_balushi/111.opus"
+      },
+      {
+        "surah_id": 112,
+        "name_ar": "الإخلاص",
+        "name_en": "Al-Ikhlas",
+        "verses_count": 4,
+        "duration_sec": 16,
+        "size_bytes": 34011,
+        "asset_path": "assets/audio/hazza_al_balushi/112.opus"
+      },
+      {
+        "surah_id": 113,
+        "name_ar": "الفلق",
+        "name_en": "Al-Falaq",
+        "verses_count": 5,
+        "duration_sec": 26,
+        "size_bytes": 53758,
+        "asset_path": "assets/audio/hazza_al_balushi/113.opus"
+      },
+      {
+        "surah_id": 114,
+        "name_ar": "الناس",
+        "name_en": "An-Nas",
+        "verses_count": 6,
+        "duration_sec": 34,
+        "size_bytes": 70385,
+        "asset_path": "assets/audio/hazza_al_balushi/114.opus"
+      }
+    ]
+  }
+]

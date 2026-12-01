@@ -1,0 +1,9 @@
+{
+  "name": "zeroone/aneesi-control-plane",
+  "type": "project",
+  "description": "Laravel Control Plane and Zero-Cost CDN Publisher for Aneesi App",
+  "require": {
+    "php": "^8.2",
+    "laravel/framework": "^11.0"
+  }
+}

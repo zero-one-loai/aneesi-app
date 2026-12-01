@@ -1,0 +1,45 @@
+name: Cloud Compress Quran Reciter (Opus)
+
+on:
+  workflow_dispatch:
+    inputs:
+      reciter_id:
+        description: "MP3Quran Reciter ID (231 = Hazza Al-Balushi)"
+        required: true
+        default: "231"
+        type: string
+      reciter_slug:
+        description: "Folder and zip slug"
+        required: true
+        default: "hazza_al_balushi"
+        type: string
+      bitrate_kbps:
+        description: "Opus bitrate in kbps (24 = crisp voice, ~83% smaller)"
+        required: true
+        default: "24"
+        type: string
+
+jobs:
+  compress:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download & compress reciter surahs to Opus in cloud
+        run: |
+          python3 scripts/compress_reciter_opus.py \
+            --reciter-id "${{ github.event.inputs.reciter_id }}" \
+            --slug "${{ github.event.inputs.reciter_slug }}" \
+            --bitrate "${{ github.event.inputs.bitrate_kbps }}" \
+            --out-root cloud_audio_out
+
+      - name: Upload compressed Opus zip artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ github.event.inputs.reciter_slug }}-opus-${{ github.event.inputs.bitrate_kbps }}k
+          path: cloud_audio_out/${{ github.event.inputs.reciter_slug }}_opus_${{ github.event.inputs.bitrate_kbps }}k.zip
+          retention-days: 14

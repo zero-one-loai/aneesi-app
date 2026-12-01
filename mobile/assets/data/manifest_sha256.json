@@ -1,0 +1,15 @@
+{
+  "quran_uthmani.sqlite": {
+    "sha256": "1b1bed8747cf16389771cdd36aeba0090838e91679a36090a67ba38c1e94d78e",
+    "surahs": 114,
+    "ayahs": 6236
+  },
+  "quran_meta.json": {
+    "sha256": "dd1bafe8fef1cb00ad98f5a87d573faf0f19a99c5080e0e770f7b18fde8e77d8"
+  },
+  "hisnul_verified.sqlite": {
+    "sha256": "97b5e7ab8f513ba54ba7a77bb00be183aadf6b2e39e7e05c1dc8acb3213503fa",
+    "groups": 134,
+    "duas": 313
+  }
+}
