@@ -142,9 +142,11 @@ def should_ignore(rel_path: str) -> bool:
     }
     if rel_norm in ignored_exact:
         return True
-    for pat in ("*.jks", "*.keystore", "*.apk", "*.aab"):
+    for pat in ("*.jks", "*.keystore", "*.apk", "*.aab", "*.pyc"):
         if fnmatch.fnmatch(os.path.basename(rel_norm), pat):
             return True
+    if "__pycache__/" in rel_norm or rel_norm.endswith("/__pycache__"):
+        return True
     return False
 
 

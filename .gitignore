@@ -23,5 +23,7 @@ mobile/android/.gradle/
 mobile/android/local.properties
 *.apk
 *.aab
+__pycache__/
+*.pyc
 .DS_Store
 Thumbs.db

@@ -27,11 +27,19 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "8.7"
+          gradle-version: "9.3.1"
 
       - name: Install Flutter dependencies
         working-directory: mobile
         run: flutter pub get
+
+      - name: Run flutter analyze
+        working-directory: mobile
+        run: flutter analyze
+
+      - name: Run flutter test
+        working-directory: mobile
+        run: flutter test
 
       - name: Configure android/local.properties and Gradle wrapper
         working-directory: mobile/android
@@ -39,7 +47,7 @@ jobs:
           echo "sdk.dir=$ANDROID_HOME" > local.properties
           echo "flutter.sdk=$FLUTTER_ROOT" >> local.properties
           if [ ! -f "./gradlew" ]; then
-            gradle wrapper --gradle-version 8.7
+            gradle wrapper --gradle-version 9.3.1
           fi
           chmod +x ./gradlew
 
@@ -58,14 +66,6 @@ jobs:
           echo "$ANDROID_KEYSTORE_BASE64" | base64 --decode > app/aneesi-release.jks
           printf "storePassword=%s\nkeyPassword=%s\nkeyAlias=%s\nstoreFile=aneesi-release.jks\n" \
             "$ANDROID_STORE_PASSWORD" "$ANDROID_KEY_PASSWORD" "$ANDROID_KEY_ALIAS" > key.properties
-
-      - name: Run flutter analyze
-        working-directory: mobile
-        run: flutter analyze
-
-      - name: Run flutter test
-        working-directory: mobile
-        run: flutter test
 
       - name: Build signed release APK
         working-directory: mobile
