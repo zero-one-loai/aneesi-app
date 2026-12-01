@@ -44,6 +44,7 @@ jobs:
       - name: Configure android/local.properties and Gradle wrapper
         working-directory: mobile/android
         run: |
+          cat "$FLUTTER_ROOT/packages/flutter_tools/templates/app_shared/android.tmpl/settings.gradle.kts.tmpl" 2>/dev/null || true
           echo "sdk.dir=$ANDROID_HOME" > local.properties
           echo "flutter.sdk=$FLUTTER_ROOT" >> local.properties
           if [ ! -f "./gradlew" ]; then
