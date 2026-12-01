@@ -499,7 +499,7 @@ class _AzkarReminderScreenState extends State<AzkarReminderScreen>
                           children: [
                             Expanded(
                               child: DropdownButtonFormField<int>(
-                                value: widget.controller.quietStartHour,
+                                initialValue: widget.controller.quietStartHour,
                                 decoration: InputDecoration(
                                   labelText: l10n.quietFromLabel,
                                 ),
@@ -523,7 +523,7 @@ class _AzkarReminderScreenState extends State<AzkarReminderScreen>
                             const SizedBox(width: 10),
                             Expanded(
                               child: DropdownButtonFormField<int>(
-                                value: widget.controller.quietEndHour,
+                                initialValue: widget.controller.quietEndHour,
                                 decoration: InputDecoration(
                                   labelText: l10n.quietToLabel,
                                 ),
@@ -569,7 +569,7 @@ class _AzkarReminderScreenState extends State<AzkarReminderScreen>
                             borderRadius: BorderRadius.circular(11),
                           ),
                           child: Icon(
-                            LucideIcons.audioLines,
+                            LucideIcons.volume2,
                             size: 19,
                             color: theme.colorScheme.primary,
                           ),

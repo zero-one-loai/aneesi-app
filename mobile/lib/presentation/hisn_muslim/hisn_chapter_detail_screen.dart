@@ -377,7 +377,7 @@ class _HisnChapterDetailScreenState extends State<HisnChapterDetailScreen> {
                                           },
                                           icon: Icon(
                                             isFav
-                                                ? LucideIcons.bookmarkCheck
+                                                ? LucideIcons.checkCircle2
                                                 : LucideIcons.bookmark,
                                             size: 18,
                                             color: isFav

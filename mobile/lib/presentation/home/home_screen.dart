@@ -18,19 +18,6 @@ class HomeScreen extends StatelessWidget {
 
   const HomeScreen({super.key, required this.controller});
 
-  void _showPendingStageNotice(BuildContext context) {
-    final l10n = controller.l10n;
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(
-        SnackBar(
-          content: Text(l10n.upcomingNotice),
-          behavior: SnackBarBehavior.floating,
-          duration: const Duration(seconds: 2),
-        ),
-      );
-  }
-
   @override
   Widget build(BuildContext context) {
     return AnimatedBuilder(

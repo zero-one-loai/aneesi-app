@@ -25,7 +25,6 @@ class MiniPlayerBar extends StatelessWidget {
         final l10n = controller.l10n;
         final theme = Theme.of(context);
         final isDark = theme.brightness == Brightness.dark;
-        final borderColor = isDark ? AppColors.darkBorder : AppColors.lightBorder;
         final secondaryText = isDark
             ? AppColors.darkTextSecondary
             : AppColors.lightTextSecondary;
