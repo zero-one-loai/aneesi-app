@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lucide_icons/lucide_icons.dart';
+import 'package:lucide_icons_flutter/lucide_icons.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../app/app_controller.dart';
 import '../../core/constants/app_identity.dart';
@@ -200,7 +200,7 @@ class SettingsScreen extends StatelessWidget {
                         children: [
                           Expanded(
                             child: _ContactTileButton(
-                              icon: LucideIcons.instagram,
+                              icon: LucideIcons.camera,
                               label: l10n.instagram,
                               borderColor: borderColor,
                               onTap: () => _openExternalUrl(
