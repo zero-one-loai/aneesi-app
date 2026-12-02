@@ -139,7 +139,7 @@ object ReminderScheduler {
         val p = prefs(context)
         val muteAtNight = p.getBoolean(KEY_SALAWAT_MUTE_NIGHT, true)
         if (!muteAtNight) return false
-        return isWithinQuietHours(context, forceCheckWindow: true)
+        return isWithinQuietHours(context, forceCheckWindow = true)
     }
 
     fun scheduleNextSalawatTick(context: Context, intervalMinutes: Int? = null) {
