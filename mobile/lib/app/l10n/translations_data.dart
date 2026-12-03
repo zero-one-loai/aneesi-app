@@ -136,6 +136,9 @@ const Map<String, Map<String, String>> kTranslationsData = {
     'repeat_mode_title': 'تكرار التلاوة',
     'up_next_queue_title': 'قائمة التشغيل الحالية',
     'no_audio_selected': 'اختر سورة لبدء الاستماع',
+    'dedication_title': 'صدقة جارية عن والديّ',
+    'dedication_body': 'جُعل هذا التطبيق صدقةً جاريةً لوجه الله تعالى، وأجره مُهدًى إلى والديّ؛ نسأل الله أن ينفع به كل من قرأه أو استمع إليه أو دلّ عليه، وأن يكتب لهما الأجر والمثوبة.',
+    'dedication_dua': '«رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا»\nاللهم اغفر لوالديّ وارحمهما وعافهما واعفُ عنهما، واجعل هذا العمل نوراً وبركةً لهما في الدنيا والآخرة.',
   },
   'en': {
     'app_title': 'Aneesi',
@@ -273,6 +276,9 @@ const Map<String, Map<String, String>> kTranslationsData = {
     'repeat_mode_title': 'Repeat Mode',
     'up_next_queue_title': 'Current Queue',
     'no_audio_selected': 'Select a surah to start listening',
+    'dedication_title': 'Ongoing Charity for My Parents',
+    'dedication_body': 'This application is dedicated as an ongoing charity (Sadaqah Jariyah) for the sake of Allah, with its reward gifted to my parents. May Allah grant benefit to everyone who reads, listens, or shares it.',
+    'dedication_dua': '"My Lord, have mercy upon them as they brought me up when I was small."\nO Allah, forgive my parents, have mercy on them, and make this work a lasting light and blessing for them.',
   },
   'fr': {
     'app_title': 'Aneesi',

@@ -106,6 +106,83 @@ class SettingsScreen extends StatelessWidget {
               ),
               const SizedBox(height: 18),
 
+              // Sadaqah Jariyah Dedication Card for Parents
+              Card(
+                child: Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Container(
+                            width: 38,
+                            height: 38,
+                            decoration: BoxDecoration(
+                              color: isDark
+                                  ? AppColors.darkPrimarySoft
+                                  : AppColors.lightPrimarySoft,
+                              borderRadius: BorderRadius.circular(10),
+                            ),
+                            child: Icon(
+                              LucideIcons.heartHandshake,
+                              size: 19,
+                              color: theme.colorScheme.primary,
+                            ),
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Text(
+                              l10n.dedicationTitle,
+                              style: theme.textTheme.titleMedium?.copyWith(
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 12),
+                      Text(
+                        l10n.dedicationBody,
+                        style: theme.textTheme.bodyMedium?.copyWith(
+                          height: 1.65,
+                        ),
+                      ),
+                      const SizedBox(height: 12),
+                      Container(
+                        width: double.infinity,
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 12,
+                        ),
+                        decoration: BoxDecoration(
+                          color: isDark
+                              ? AppColors.darkPrimarySoft
+                              : AppColors.lightPrimarySoft,
+                          borderRadius: BorderRadius.circular(12),
+                          border: Border.all(
+                            color: theme.colorScheme.primary.withValues(
+                              alpha: 0.22,
+                            ),
+                          ),
+                        ),
+                        child: Text(
+                          l10n.dedicationDua,
+                          textAlign: TextAlign.center,
+                          style: theme.textTheme.bodyMedium?.copyWith(
+                            fontFamily: l10n.isArabic ? 'AmiriQuran' : null,
+                            fontWeight: FontWeight.w600,
+                            height: 1.8,
+                            color: theme.colorScheme.primary,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(height: 18),
+
               // Official Zero_One Company Developer & Contact Card
               Card(
                 child: Padding(

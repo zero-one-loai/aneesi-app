@@ -100,6 +100,12 @@ class MiniPlayerBar extends StatelessWidget {
                       ),
                     IconButton(
                       onPressed: audio.togglePlayPause,
+                      visualDensity: VisualDensity.compact,
+                      constraints: const BoxConstraints(
+                        minWidth: 36,
+                        minHeight: 36,
+                      ),
+                      padding: EdgeInsets.zero,
                       icon: Icon(
                         audio.isPlaying ? LucideIcons.pause : LucideIcons.play,
                         size: 20,
@@ -108,11 +114,32 @@ class MiniPlayerBar extends StatelessWidget {
                     ),
                     IconButton(
                       onPressed: audio.skipNext,
+                      visualDensity: VisualDensity.compact,
+                      constraints: const BoxConstraints(
+                        minWidth: 36,
+                        minHeight: 36,
+                      ),
+                      padding: EdgeInsets.zero,
                       icon: Icon(
                         l10n.isRtl
                             ? LucideIcons.skipBack
                             : LucideIcons.skipForward,
                         size: 18,
+                      ),
+                    ),
+                    IconButton(
+                      tooltip: l10n.close,
+                      onPressed: audio.stopAndClose,
+                      visualDensity: VisualDensity.compact,
+                      constraints: const BoxConstraints(
+                        minWidth: 36,
+                        minHeight: 36,
+                      ),
+                      padding: EdgeInsets.zero,
+                      icon: Icon(
+                        LucideIcons.x,
+                        size: 18,
+                        color: secondaryText,
                       ),
                     ),
                   ],

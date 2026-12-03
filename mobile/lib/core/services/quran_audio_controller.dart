@@ -9,11 +9,18 @@ import '../models/audio_models.dart';
 
 class AneesiAudioHandler extends BaseAudioHandler with QueueHandler, SeekHandler {
   final AudioPlayer player;
-  VoidCallback? onCompletedSurahInSleepMode;
+  VoidCallback? onSessionStopped;
+  StreamSubscription<PlaybackEvent>? _playbackEventSub;
+  StreamSubscription<int?>? _indexSub;
+  bool _isStopping = false;
 
-  AneesiAudioHandler(this.player) {
-    player.playbackEventStream.map(_transformEvent).pipe(playbackState);
-    player.currentIndexStream.listen((idx) {
+  AneesiAudioHandler(this.player, {this.onSessionStopped}) {
+    _playbackEventSub = player.playbackEventStream.listen((event) {
+      if (_isStopping) return;
+      playbackState.add(_transformEvent(event));
+    });
+    _indexSub = player.currentIndexStream.listen((idx) {
+      if (_isStopping) return;
       final q = queue.value;
       if (idx != null && idx >= 0 && idx < q.length) {
         mediaItem.add(q[idx]);
@@ -22,6 +29,14 @@ class AneesiAudioHandler extends BaseAudioHandler with QueueHandler, SeekHandler
   }
 
   PlaybackState _transformEvent(PlaybackEvent event) {
+    if (player.processingState == ProcessingState.idle) {
+      return PlaybackState(
+        controls: const [],
+        systemActions: const {},
+        processingState: AudioProcessingState.idle,
+        playing: false,
+      );
+    }
     return PlaybackState(
       controls: [
         MediaControl.skipToPrevious,
@@ -33,8 +48,9 @@ class AneesiAudioHandler extends BaseAudioHandler with QueueHandler, SeekHandler
         MediaAction.seek,
         MediaAction.seekForward,
         MediaAction.seekBackward,
+        MediaAction.stop,
       },
-      androidCompactActionIndices: const [0, 1, 2],
+      androidCompactActionIndices: const [0, 1, 3],
       processingState: const {
         ProcessingState.idle: AudioProcessingState.idle,
         ProcessingState.loading: AudioProcessingState.loading,
@@ -71,8 +87,41 @@ class AneesiAudioHandler extends BaseAudioHandler with QueueHandler, SeekHandler
 
   @override
   Future<void> stop() async {
-    await player.stop();
-    return super.stop();
+    if (_isStopping) return;
+    _isStopping = true;
+    try {
+      await player.stop();
+      mediaItem.add(null);
+      queue.add(const []);
+      playbackState.add(
+        PlaybackState(
+          controls: const [],
+          systemActions: const {},
+          processingState: AudioProcessingState.idle,
+          playing: false,
+        ),
+      );
+      await super.stop();
+      onSessionStopped?.call();
+    } finally {
+      _isStopping = false;
+    }
+  }
+
+  @override
+  Future<void> onTaskRemoved() async {
+    await stop();
+    await super.onTaskRemoved();
+  }
+
+  @override
+  Future<void> onNotificationDeleted() async {
+    await stop();
+  }
+
+  void disposeHandler() {
+    _playbackEventSub?.cancel();
+    _indexSub?.cancel();
   }
 }
 
@@ -131,11 +180,18 @@ class QuranAudioController extends ChangeNotifier {
 
     try {
       _handler = await AudioService.init(
-        builder: () => AneesiAudioHandler(_player),
+        builder: () => AneesiAudioHandler(
+          _player,
+          onSessionStopped: () {
+            _persistSession();
+            _clearSessionState();
+          },
+        ),
         config: const AudioServiceConfig(
           androidNotificationChannelId: 'com.zeroone.aneesi.audio',
           androidNotificationChannelName: 'تلاوة القرآن الكريم - أنيسي',
-          androidNotificationOngoing: true,
+          androidResumeOnClick: false,
+          androidNotificationOngoing: false,
           androidStopForegroundOnPause: true,
         ),
       );
@@ -348,6 +404,32 @@ class QuranAudioController extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> stopAndClose() async {
+    _persistSession();
+    cancelSleepTimer();
+    if (_handler != null) {
+      await _handler!.stop();
+    } else {
+      await _player.stop();
+    }
+    _clearSessionState();
+  }
+
+  void _clearSessionState() {
+    _sleepTicker?.cancel();
+    _sleepTicker = null;
+    _sleepRemaining = null;
+    _stopAfterCurrentSurah = false;
+    _activeReciter = null;
+    _queue = [];
+    _currentIndex = 0;
+    _isPlaying = false;
+    _position = Duration.zero;
+    _duration = Duration.zero;
+    _activePlaylistName = null;
+    notifyListeners();
+  }
+
   void _persistSession() {
     final rec = _activeReciter;
     final cur = currentSurah;
@@ -365,6 +447,7 @@ class QuranAudioController extends ChangeNotifier {
   void dispose() {
     _sleepTicker?.cancel();
     _sessionSaveTimer?.cancel();
+    _handler?.disposeHandler();
     _player.dispose();
     super.dispose();
   }

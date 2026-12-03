@@ -268,6 +268,16 @@ class AudioPlayerScreen extends StatelessWidget {
                 onPressed: () => _showQueueSheet(context),
                 icon: const Icon(LucideIcons.listMusic, size: 20),
               ),
+              IconButton(
+                tooltip: l10n.close,
+                onPressed: () async {
+                  await audio.stopAndClose();
+                  if (context.mounted) {
+                    Navigator.of(context).maybePop();
+                  }
+                },
+                icon: const Icon(LucideIcons.x, size: 20),
+              ),
             ],
           ),
           body: SafeArea(

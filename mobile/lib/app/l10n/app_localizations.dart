@@ -169,4 +169,9 @@ class AppLocalizations {
   String get repeatModeTitle => tr('repeat_mode_title');
   String get upNextQueueTitle => tr('up_next_queue_title');
   String get noAudioSelected => tr('no_audio_selected');
+
+  // Sadaqah Jariyah Dedication
+  String get dedicationTitle => tr('dedication_title');
+  String get dedicationBody => tr('dedication_body');
+  String get dedicationDua => tr('dedication_dua');
 }
